@@ -9,7 +9,7 @@
 
 ###
 
-<h1 align="center">⚜️ Welcome to my Github !</h1>
+<h1 align="center">Backend Developer | Java</h1>
 
 ###
 
